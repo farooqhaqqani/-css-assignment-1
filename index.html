@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 1: Personal Profile Card</title>
+</head>
+<!-- 1. Background color applied to the body -->
+<body>
+       <center> 
+        <!-- 2. Heading in uppercase with increased letter/word spacing and different color/size -->
+        <h2 style="text-transform: uppercase; color: #1a73e8; font-size: 24px; letter-spacing: 4px; word-spacing: 6px; margin-bottom: 20px;">
+            MY PROFILE
+        </h2>
+        
+        <!-- 3. Name with different text color and size -->
+        <p style="color: #333333; font-size: 22px; font-weight: bold; margin: 10px 0;">
+            Name: farooq
+        </p>
+        
+        <!-- 4. Title with different color and size -->
+        <i><p style="color: #5f6368; font-size: 16px;>
+            Web Development Student
+        </p>
+        
+        <!-- 5. Quote with custom background and color -->
+        <p style="color: #d93025; font-size: 15px; background-color: #fce8e6; padding: 10px; border-radius: 5px; margin: 15px 0;">
+            "I believe practice makes perfect."
+        </p>
+
+                    <!-- 6. Contact Details -->
+        <div ><center>
+            <p style="margin: 5px 0;"><strong>Email:</strong> ali@gmail.com</p>
+            <p style="margin: 5px 0;"><strong>Phone:</strong> 0300-1234567</p>
+            </center>
+        </div>
+
+        
+        <!-- 7. Thank You message -->
+        <p style="color: #188038; font-size: 18px; font-weight: bold; margin-top: 25px; letter-spacing: 1px;">
+            Thank You
+        </p>
+       </i> 
+    </div>
+</center>
+
+</body>
+</html>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 2: Restaurant Poster</title>
+    <br>
+</head>
+<body style="background-color: #f5f5f5; font-family: 'Arial Black', Gadget, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;">
+
+    <!-- Restaurant Poster Container -->
+    <div style="background-color: #d63031; width: 380px; padding: 40px; border-radius: 20px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.2); border: 5px solid #f5b041;">
+        
+        <!-- Main Heading / Restaurant Name -->
+        <h1 style="text-transform: uppercase; color: #ffffff; font-size: 42px; letter-spacing: 3px; margin: 0 0 10px 0; text-shadow: 3px 3px 0px #2d3436;">
+            PIZZA HOUSE
+        </h1>
+        
+        <!-- Tagline with dots -->
+        <p style="color: #f5b041; font-size: 18px; font-weight: bold; letter-spacing: 2px; word-spacing: 5px; margin: 0 0 30px 0; font-family: 'Segoe UI', sans-serif;">
+            Fresh • Hot • Delicious
+        </p>
+        
+        <!-- offer box Button / Action Link -->
+
+            </p>
+            <p style="color: #2d3436; font-size: 24px; font-weight: 900; margin: 0; letter-spacing: 1px;">
+                Buy 1 Get 1 Free
+            </p>
+        </div>
+        
+        <!-- Order Now Button / Action Link -->
+            Order Now
+        </a>
+        
+    </div>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC School Notice Board</title>
+    <style>
+        /* Reset and Center Page Layout */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        /* The Outer Wood Frame matching the image style */
+        .board-frame {
+            background-color: #b07d4d; /* Light wood frame tone */
+            padding: 14px;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+            border: 3px solid #8c5a2b;
+        }
+
+        /* The Inner Corkboard Surface */
+        .cork-board {
+            width: 650px;
+            height: 440px;
+            background-color: #dfae74; /* Cork base color */
+            /* Fine noise grain pattern to simulate cork texture */
+        
+            background-size: 6px 6px;
+            background-position: 0 0, 3px 3px;
+            position: relative;
+            border: 3px inset rgba(0,0,0,0.15);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* The Paper Notice Document */
+        .notice-paper {
+            background-color: #ffffff;
+            width: 320px;
+            padding: 30px 24px;
+            box-shadow: 2px 5px 12px rgba(0,0,0,0.2);
+            position: relative;
+            text-align: center;
+            border-top: 5px solid #1a237e;
+        }
+
+        /* Red Pushpin holding up the sheet */
+        .push-pin {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            width: 14px;
+            height: 14px;
+            background-color: #e53935;
+            border-radius: 50%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+            z-index: 10;
+        }
+        .push-pin::after {
+            content: '';
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 4px;
+            height: 4px;
+            background: rgba(255,255,255,0.5);
+            border-radius: 50%;
+        }
+
+        /* Typography & Layout inside the Notice */
+        .school-header {
+            font-size: 26px;
+            font-weight: 900;
+            color: #1a237e;
+            letter-spacing: 0.5px;
+            margin-bottom: 2px;
+        }
+
+        .admission-tag {
+            font-size: 16px;
+            font-weight: 700;
+            color: #e53935;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .divider {
+            height: 1px;
+            background: #e0e0e0;
+            margin: 15px 0;
+        }
+
+        .details-box {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+
+        .info-line {
+            font-size: 15px;
+            color: #424242;
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .info-line strong {
+            color: #111111;
+        }
+
+        .date-text {
+            color: #e53935;
+            font-weight: 700;
+        }
+
+        /* Call-to-action Button */
+        .btn-apply {
+            display: inline-block;
+            background-color: #1a237e;
+            color: #ffffff;
+            padding: 12px 35px;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+            text-transform: uppercase;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+            transition: opacity 0.2s;
+        }
+
+        .btn-apply:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Outer Wooden Frame -->
+    <div class="board-frame">
+        <!-- Textured Cork Surface -->
+        <div class="cork-board">
+
+            <!-- Pinned Document Sheet -->
+            <div class="notice-paper">
+                <!-- Push Pin Graphic -->
+                <div class="push-pin"></div>
+                
+                <!-- Notice Header -->
+                <div class="school-header">ABC SCHOOL</div>
+                <div class="admission-tag">Admission Open 2026</div>
+                
+                <div class="divider"></div>
+                
+                <!-- Notice Info Body -->
+                <div class="details-box">
+                    <div class="info-line">
+                        <span><strong>Classes:</strong></span>
+                        <span>Grade 1 to Grade 10</span>
+                    </div>
+                    <div class="info-line">
+                        <span><strong>Last Date:</strong></span>
+                        <span class="date-text">20 July 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Action Link -->
+                <a href="#" class="btn-apply">Apply Now</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
